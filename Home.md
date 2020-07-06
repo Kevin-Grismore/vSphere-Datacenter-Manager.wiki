@@ -3,7 +3,9 @@ This project automates the clone-deploy-boot process that was previously conduct
 # How it works
 
 ### The Kit Info file
-This application's execution depends on a Kit Info file, an XML document that contains key-value pairs defining a kit, shorthand for a vApp and all its contents and properties. vApp is VMware's name for a collection of VMs with shared resources. A kit contains a name, a list of VMs and their respective names, as well as networks that each VM must connect to. At startup, the kit info is read in and a list of kits is displayed. Existing kits can be edited and new kits can be added.
+This application's execution depends on a Kit Info file, an XML document that contains key-value pairs defining a kit, shorthand for a vApp and all its contents and properties. vApp is VMware's name for a collection of VMs with shared resources. A kit contains a name, a list of VMs and their respective names, as well as networks that each VM must connect to. At startup, the kit info is read in and a list of kits is displayed. Existing kits can be edited and new kits can be added. Most of this work is done is 27vApp/AddKit.cs. The classes that are written to and read from the Kit Info file are KitInfo and VM, which can be found in 27vApp/KitInfo.cs and 27vApp/VM.cs.
+
+For file writing and reading, this application uses a modified form of C#'s Dictionary class that is serializable. This can be found in 27vApp/SerializableDictionary.cs.
 
 ### Scanning
 From 27vApp/Form1.cs:
