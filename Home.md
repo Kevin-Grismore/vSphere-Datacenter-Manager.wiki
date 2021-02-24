@@ -28,7 +28,7 @@ Example:
 > Deploying with cloning:
 > > Clone vApp from Server 1 to Server 2: slow copy * 1
 > > >      Deploy n vApps to Server 1 from base vApp on Server 1: fast copy * n
-> > >      Deploy n vApps to Server 2 from base vApp on Server 1: fast copy * n
+> > >      Deploy n vApps to Server 2 from base vApp on Server 2: fast copy * n
 
 The entire clone-deploy-boot process can take several hours when dozens of kits are needed, so saved time is valuable. The more servers that are targets for deployment, and the more deployments there are, the more time cloning first saves.
 
